@@ -14,7 +14,7 @@ mantenibilidad y aplicaciones backend.
 - Profesor: Brais Moure.
 - Fecha de inicio: 17/12/2026.
 - Estado: En curso.
-- Clases completadas: 1/65 anunciadas (1,54 %).
+- Clases completadas: 2/65 anunciadas (3,08 %).
 - Módulos visibles completados: 1/6.
 - Evaluaciones: ninguna rendida.
 
@@ -26,7 +26,7 @@ el contenido restante dentro del campus antes de fijar la numeración.
 | Módulo | Clases | Progreso |
 | --- | --- | --- |
 | [01 — Bienvenida](Modulo_01_Bienvenida/README.md) | 1/1 | 100 % |
-| [02 — Fundamentos](Modulo_02_Fundamentos/README.md) | 0/13 | 0 % |
+| [02 — Fundamentos](Modulo_02_Fundamentos/README.md) | 1/13 | 7,69 % |
 | [03 — Básico](Modulo_03_Basico/README.md) | 0/11 | 0 % |
 | [04 — Intermedio](Modulo_04_Intermedio/README.md) | 0/8 | 0 % |
 | [05 — Principios SOLID](Modulo_05_Principios_SOLID/README.md) | 0/7 | 0 % |
@@ -38,7 +38,8 @@ el contenido restante dentro del campus antes de fijar la numeración.
 - Bash 5.3.9, Warp y VS Code.
 - Python 3.14.4; pip 25.1.1 dentro de .venv.
 - Git 2.53.0 y GitHub CLI 2.46.0.
-- Operaciones Git remotas mediante SSH.
+- Lectura de origin por HTTPS (fetch, pull y verificaciones).
+- Escritura en origin exclusivamente por SSH (push).
 - Entorno virtual excluido del control de versiones.
 
 ## Metodología

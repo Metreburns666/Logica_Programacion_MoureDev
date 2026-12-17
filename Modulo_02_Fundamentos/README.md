@@ -6,11 +6,11 @@ Consolidar el razonamiento con tipos, estructuras de control, funciones, estruct
 
 ## Progreso
 
-0/13 clases completadas.
+1/13 clases completadas (7,69 %).
 
 ## Temario provisional
 
-- [ ] 02 — Introducción: Fundamentos
+- [x] [02 — Introducción: Fundamentos](Clase_02_Introduccion_Fundamentos/README.md)
 - [ ] 03 — Sintaxis, variables, tipos de datos y Hola Mundo
 - [ ] 04 — Operadores y estructuras de control
 - [ ] 05 — Funciones y alcance
@@ -26,6 +26,6 @@ Consolidar el razonamiento con tipos, estructuras de control, funciones, estruct
 
 ## Apuntes y práctica
 
-Las clases se documentarán después de completar su contenido y práctica.
+El módulo incluye una introducción, 11 ejercicios y un test de conocimientos.
 
 [Volver al índice](../README.md)
