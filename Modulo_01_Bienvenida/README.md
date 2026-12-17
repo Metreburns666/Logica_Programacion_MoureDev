@@ -2,18 +2,18 @@
 
 ## Objetivo
 
-Definir el objetivo del curso, sus recursos y la metodología de trabajo.
+Ubicar los recursos del campus y aprender a encontrar los retos de programación que acompañan cada tema.
 
 ## Progreso
 
-0/1 clases completadas.
+1/1 clases completadas (100 %) · 17/12/2026.
 
-## Temario provisional
+## Temario
 
-- [ ] 01 — Bienvenida
+- [x] [01 — Bienvenida](Clase_01_Bienvenida/README.md)
 
-## Apuntes y práctica
+## Apuntes
 
-Las clases se documentarán después de completar su contenido y práctica.
+La ruta de estudio del campus orienta la elección de cursos. Para buscar un ejercicio, usá la sección Roadmap de Retos de Programación. Los apuntes de la clase incluyen los accesos a ambas rutas, la comunidad y las instrucciones de participación.
 
 [Volver al índice](../README.md)

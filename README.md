@@ -14,8 +14,8 @@ mantenibilidad y aplicaciones backend.
 - Profesor: Brais Moure.
 - Fecha de inicio: 17/12/2026.
 - Estado: En curso.
-- Clases completadas: 0/65 anunciadas (0 %).
-- Módulos visibles completados: 0/6.
+- Clases completadas: 1/65 anunciadas (1,54 %).
+- Módulos visibles completados: 1/6.
 - Evaluaciones: ninguna rendida.
 
 El temario público enumera 62 de las 65 clases anunciadas. Se verificará
@@ -25,7 +25,7 @@ el contenido restante dentro del campus antes de fijar la numeración.
 
 | Módulo | Clases | Progreso |
 | --- | --- | --- |
-| [01 — Bienvenida](Modulo_01_Bienvenida/README.md) | 0/1 | 0 % |
+| [01 — Bienvenida](Modulo_01_Bienvenida/README.md) | 1/1 | 100 % |
 | [02 — Fundamentos](Modulo_02_Fundamentos/README.md) | 0/13 | 0 % |
 | [03 — Básico](Modulo_03_Basico/README.md) | 0/11 | 0 % |
 | [04 — Intermedio](Modulo_04_Intermedio/README.md) | 0/8 | 0 % |
