@@ -30,5 +30,24 @@ El directorio .venv/ no se versiona.
 
 ## Referencia acumulativa
 
-Los conceptos, ejemplos, patrones de solución y errores frecuentes se
-incorporarán al completar las clases. Aún no hay clases documentadas.
+### Clase 03 — Variables y tipos
+
+```python
+# Un comentario por línea
+lenguaje = "Python"
+intentos = 1
+precio = 1.5
+activo = True
+activo = False
+print(f"¡Hola, {lenguaje}!")
+print(activo, type(activo))  # False <class 'bool'>
+```
+
+- `=` vincula un nombre a un valor. Al reasignar, el nombre pasa a referirse al nuevo objeto.
+- `type(x)` devuelve la clase exacta. `isinstance(x, T)` también acepta subclases.
+- `int` representa enteros, `float` números de punto flotante, `bool` valores de verdad y `str` texto.
+- `#` inicia un comentario. Las comillas triples delimitan cadenas. La primera instrucción de un módulo, clase o función puede ser una cadena de documentación.
+- Usar `snake_case` para variables y `MAYUSCULAS_CON_GUIONES` para constantes por convención.
+- Cuidado en formularios y APIs. `bool("False")` da `True` porque la cadena no está vacía.
+
+[Repasar la clase 03](Modulo_02_Fundamentos/Clase_03_Sintaxis_Variables_Tipos_De_Datos_Y_Hola_Mundo/README.md)
