@@ -6,13 +6,13 @@ Consolidar el razonamiento con tipos, estructuras de control, funciones, estruct
 
 ## Progreso
 
-2/13 clases completadas (15,38 %). 1/11 ejercicios resueltos. Test pendiente.
+3/13 clases completadas (23,08 %). 2/11 ejercicios resueltos. Test pendiente.
 
 ## Temario provisional
 
 - [x] [02 — Introducción: Fundamentos](Clase_02_Introduccion_Fundamentos/README.md)
 - [x] [03 — Sintaxis, variables, tipos de datos y Hola Mundo](Clase_03_Sintaxis_Variables_Tipos_De_Datos_Y_Hola_Mundo/README.md)
-- [ ] 04 — Operadores y estructuras de control
+- [x] [04 — Operadores y estructuras de control](Clase_04_Operadores_Y_Estructuras_De_Control/README.md)
 - [ ] 05 — Funciones y alcance
 - [ ] 06 — Estructuras de datos
 - [ ] 07 — Cadenas de caracteres
@@ -29,5 +29,7 @@ Consolidar el razonamiento con tipos, estructuras de control, funciones, estruct
 El módulo incluye una introducción, 11 ejercicios y un test de conocimientos.
 
 [Solución original del reto #00](Clase_03_Sintaxis_Variables_Tipos_De_Datos_Y_Hola_Mundo/Metreburns666.py) · [PR #9952](https://github.com/mouredev/roadmap-retos-programacion/pull/9952)
+
+[Solución original del reto #01](Clase_04_Operadores_Y_Estructuras_De_Control/Metreburns666.py) · Extra verificado con 14 resultados.
 
 [Volver al índice](../README.md)

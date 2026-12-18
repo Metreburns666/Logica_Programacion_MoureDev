@@ -51,3 +51,14 @@ print(activo, type(activo))  # False <class 'bool'>
 - Cuidado en formularios y APIs. `bool("False")` da `True` porque la cadena no está vacía.
 
 [Repasar la clase 03](Modulo_02_Fundamentos/Clase_03_Sintaxis_Variables_Tipos_De_Datos_Y_Hola_Mundo/README.md)
+
+### Clase 04 — Operadores y control
+
+- `/` divide, `//` redondea el cociente hacia abajo y `%` devuelve el resto. Con enteros, `-7 // 3` da `-3`.
+- `==` compara valores, `is` compara identidad e `in` comprueba pertenencia. Usá `is None` para detectar ausencia.
+- `and` y `or` cortan la evaluación cuando conocen el resultado y devuelven un operando. `not` devuelve un booleano. `&` y `|` operan bit a bit sobre enteros.
+- `if/elif/else` elige una rama. `for` recorre elementos. En un `while`, revisá qué cambia en cada vuelta.
+- `range(inicio, fin)` excluye el fin. Probá límites, exclusiones y cantidad de resultados.
+- Capturá el error esperado con `except ZeroDivisionError:`. Reservá `finally` para acciones que deban ejecutarse al salir.
+
+[Repasar la clase 04](Modulo_02_Fundamentos/Clase_04_Operadores_Y_Estructuras_De_Control/README.md)
