@@ -72,3 +72,11 @@ print(activo, type(activo))  # False <class 'bool'>
 - En una prueba, verificá por separado lo impreso y lo devuelto. El extra imprime 100 líneas y devuelve 53.
 
 [Repasar la clase 05](Modulo_02_Fundamentos/Clase_05_Funciones_Y_Alcance/README.md)
+
+## Clase 06 — Estructuras de datos
+- `list.sort()` modifica la lista y devuelve `None`. `sorted(iterable)` crea una lista.
+- Una tupla no admite reemplazos por índice. Un conjunto elimina duplicados y carece de orden garantizado.
+- `dict` conserva el orden de inserción. Asignar una clave existente reemplaza el valor.
+- Guardar teléfonos como texto preserva ceros iniciales. `isdigit()` acepta ². Para limitarse a 0–9, combinar la comprobación de dígitos con `isascii()`.
+
+[Repasar la clase 06](Modulo_02_Fundamentos/Clase_06_Estructuras_De_Datos/README.md)
