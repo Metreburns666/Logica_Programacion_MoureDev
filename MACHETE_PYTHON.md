@@ -62,3 +62,13 @@ print(activo, type(activo))  # False <class 'bool'>
 - Capturá el error esperado con `except ZeroDivisionError:`. Reservá `finally` para acciones que deban ejecutarse al salir.
 
 [Repasar la clase 04](Modulo_02_Fundamentos/Clase_04_Operadores_Y_Estructuras_De_Control/README.md)
+
+### Clase 05 — Funciones y alcance
+
+- `print(x)` muestra el valor. `return x` termina la llamada y entrega el valor. Sin retorno explícito, la función devuelve `None`.
+- `def f(a, b=0, *args, **kwargs):` declara un parámetro obligatorio, otro con valor predeterminado, una tupla de argumentos adicionales y un diccionario de argumentos por nombre.
+- `return a, b` devuelve una tupla. `x, y = f()` requiere que el resultado se pueda desempaquetar en dos elementos.
+- Para leer un nombre, revisá el ámbito local, las funciones envolventes, el módulo y los nombres incorporados, en ese orden.
+- En una prueba, verificá por separado lo impreso y lo devuelto. El extra imprime 100 líneas y devuelve 53.
+
+[Repasar la clase 05](Modulo_02_Fundamentos/Clase_05_Funciones_Y_Alcance/README.md)
