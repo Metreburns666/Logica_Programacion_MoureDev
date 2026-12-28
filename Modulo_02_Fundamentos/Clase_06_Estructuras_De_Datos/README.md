@@ -1,12 +1,17 @@
-# Clase 06 — Estructuras de datos
+# <img src="./cabecera-curso.svg" width="100%" alt="Clase 06 — Estructuras de datos">
 
 18/12/2026 · Fundamentos · [Reto #03](https://github.com/mouredev/roadmap-retos-programacion/blob/main/Roadmap/03%20-%20ESTRUCTURAS%20DE%20DATOS/ejercicio.md)
 
 Clase completada. El [modelo en Python](Metreburns666.py) es de Brais Moure (MoureDev). Se conserva con atribución. Práctica independiente pendiente, sin PR del modelo.
 
+<a name="parte-obligatoria"></a>
+<img src="./descripcion-1.svg" width="100%" alt="Parte obligatoria · La elección depende de cómo se consulta la información, si el orden importa y qué se puede repetir.">
+
+<!-- Fuente de la tarjeta
 ## Parte obligatoria
 
 La elección depende de cómo se consulta la información, si el orden importa y qué se puede repetir.
+-->
 
 | Colección | Qué muestra el ejemplo | Cuándo elegirla |
 | --- | --- | --- |

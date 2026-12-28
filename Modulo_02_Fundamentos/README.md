@@ -1,8 +1,13 @@
-# Módulo 02 — Fundamentos
+# <img src="./cabecera-curso.svg" width="100%" alt="Módulo 02 — Fundamentos">
 
+<a name="objetivo"></a>
+<img src="./descripcion-1.svg" width="100%" alt="Objetivo · Consolidar el razonamiento con tipos, estructuras de control, funciones, estructuras de datos y orientación a objetos.">
+
+<!-- Fuente de la tarjeta
 ## Objetivo
 
 Consolidar el razonamiento con tipos, estructuras de control, funciones, estructuras de datos y orientación a objetos.
+-->
 
 ## Progreso
 

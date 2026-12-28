@@ -1,8 +1,13 @@
-# Módulo 04 — Intermedio
+# <img src="./cabecera-curso.svg" width="100%" alt="Módulo 04 — Intermedio">
 
+<a name="objetivo"></a>
+<img src="./descripcion-1.svg" width="100%" alt="Objetivo · Relacionar funciones, patrones, comunicaciones HTTP y registro de eventos con aplicaciones backend.">
+
+<!-- Fuente de la tarjeta
 ## Objetivo
 
 Relacionar funciones, patrones, comunicaciones HTTP y registro de eventos con aplicaciones backend.
+-->
 
 ## Progreso
 

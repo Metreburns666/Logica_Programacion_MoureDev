@@ -1,8 +1,13 @@
-# Módulo 06 — Avanzado
+# <img src="./cabecera-curso.svg" width="100%" alt="Módulo 06 — Avanzado">
 
+<a name="objetivo"></a>
+<img src="./descripcion-1.svg" width="100%" alt="Objetivo · Integrar técnicas de resolución de problemas en desafíos de mayor complejidad y justificar decisiones de implementación.">
+
+<!-- Fuente de la tarjeta
 ## Objetivo
 
 Integrar técnicas de resolución de problemas en desafíos de mayor complejidad y justificar decisiones de implementación.
+-->
 
 ## Progreso
 

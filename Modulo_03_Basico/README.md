@@ -1,8 +1,13 @@
-# Módulo 03 — Básico
+# <img src="./cabecera-curso.svg" width="100%" alt="Módulo 03 — Básico">
 
+<a name="objetivo"></a>
+<img src="./descripcion-1.svg" width="100%" alt="Objetivo · Practicar el manejo de datos, archivos, pruebas y herramientas comunes de Python.">
+
+<!-- Fuente de la tarjeta
 ## Objetivo
 
 Practicar el manejo de datos, archivos, pruebas y herramientas comunes de Python.
+-->
 
 ## Progreso
 

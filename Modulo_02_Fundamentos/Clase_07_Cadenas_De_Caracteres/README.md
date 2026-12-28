@@ -1,12 +1,17 @@
-# Clase 07 — Cadenas de caracteres
+# <img src="./cabecera-curso.svg" width="100%" alt="Clase 07 — Cadenas de caracteres">
 
 28/12/2026 · Fundamentos · [Reto #04](https://github.com/mouredev/roadmap-retos-programacion/blob/main/Roadmap/04%20-%20CADENAS%20DE%20CARACTERES/ejercicio.md) · Dificultad media
 
 Clase completada. Modelo de Brais Moure (MoureDev Campus), conservado con atribución. Práctica propia sin verificar.
 
+<a name="qué-cambia-al-transformar-un-texto"></a>
+<img src="./descripcion-1.svg" width="100%" alt="¿Qué cambia al transformar un texto? · Una cadena de Python es una secuencia inmutable de puntos de código Unicode. Al aplicar strip() o replace(), hay que usar el resultado para ver el cambio. La cadena de partida conserva su valor.">
+
+<!-- Fuente de la tarjeta
 ## ¿Qué cambia al transformar un texto?
 
 Una cadena de Python es una secuencia inmutable de puntos de código Unicode. Al aplicar `strip()` o `replace()`, hay que usar el resultado para ver el cambio. La cadena de partida conserva su valor.
+-->
 
 | Operación del modelo | Resultado | Qué observar |
 | --- | --- | --- |

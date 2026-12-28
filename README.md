@@ -1,12 +1,21 @@
-# Lógica de Programación — MoureDev
+# <img src="./cabecera-curso.svg" width="100%" alt="Lógica de Programación — MoureDev">
 
+<img src="./descripcion-1.svg" width="100%" alt="Presentación · Repositorio personal de aprendizaje de Lucas Metrebian.">
+
+<!-- Fuente de la tarjeta
 Repositorio personal de aprendizaje de Lucas Metrebian.
+-->
 
+<a name="objetivo"></a>
+<img src="./descripcion-2.svg" width="100%" alt="Objetivo · Fortalecer el razonamiento algorítmico y la resolución de problemas en Python, con especial atención a casos límite, pruebas, legibilidad, mantenibilidad y aplicaciones backend.">
+
+<!-- Fuente de la tarjeta
 ## Objetivo
 
 Fortalecer el razonamiento algorítmico y la resolución de problemas
 en Python, con especial atención a casos límite, pruebas, legibilidad,
 mantenibilidad y aplicaciones backend.
+-->
 
 ## Ficha del curso
 

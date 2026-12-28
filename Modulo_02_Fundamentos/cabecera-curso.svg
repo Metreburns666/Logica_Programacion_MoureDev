@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="104" viewBox="0 0 920 104">
+<title>MÓDULO 02 · Fundamentos</title>
+<path fill="#251532" stroke="#9c5ac1" stroke-width="2" d="M13 1H907V7H913V13H919V91H913V97H907V103H13V97H7V91H1V13H7V7H13Z"/>
+<path fill="#9c5ac1" opacity=".23" transform="translate(0 0)" d="M644 103v-6h24v-6h18v-6h18v-6h12v-6h24v6h18v6h18v-6h12v-6h12v-6h12v-6h24v6h12v6h12v6h18v-6h12v-6h12v-6h16v30h-6v6h-6v6Z"/><path fill="#251532" opacity="1" transform="translate(0 0)" d="M706 103V97H742V91H762V85H774V79H790V85H802V91H818V97H838V91H852V85H866V79H878V73H890V79H902V85H918V91H912V97H906V103Z"/><g transform="translate(4 14)"><g shape-rendering="crispEdges" transform="translate(12 10) scale(3)">
+<path fill="#f6f4ff" d="M7 0h6v1h-6ZM5 1h10v1h-10ZM4 2h3v1h-3ZM13 2h3v1h-3ZM3 3h2v1h-2ZM15 3h2v1h-2ZM2 4h2v1h-2ZM16 4h2v1h-2ZM2 5h1v1h-1ZM17 5h1v1h-1ZM2 6h1v1h-1ZM17 6h1v1h-1ZM1 8h1v1h-1ZM17 8h2v1h-2ZM1 9h1v1h-1ZM18 9h1v1h-1ZM2 11h1v1h-1ZM17 11h1v1h-1ZM3 12h2v1h-2ZM15 12h2v1h-2ZM5 13h10v1h-10ZM3 15h2v1h-2ZM15 15h2v1h-2ZM2 16h4v1h-4ZM14 16h4v1h-4ZM2 17h1v1h-1ZM5 17h10v1h-10ZM17 17h1v1h-1ZM5 18h2v1h-2ZM13 18h2v1h-2Z"/>
+<path fill="#a8b3df" d="M7 2h6v1h-6ZM5 3h1v1h-1ZM14 3h1v1h-1ZM4 4h1v1h-1ZM15 4h1v1h-1ZM3 5h1v1h-1ZM16 5h1v1h-1ZM3 6h1v1h-1ZM16 6h1v1h-1ZM1 7h3v1h-3ZM16 7h3v1h-3ZM2 8h2v1h-2ZM16 8h1v1h-1ZM2 9h2v1h-2ZM16 9h2v1h-2ZM1 10h3v1h-3ZM16 10h3v1h-3ZM3 11h2v1h-2ZM15 11h2v1h-2ZM2 12h1v1h-1ZM5 12h1v1h-1ZM14 12h1v1h-1ZM17 12h1v1h-1ZM3 13h2v1h-2ZM15 13h2v1h-2ZM5 14h10v1h-10ZM6 16h2v1h-2ZM12 16h2v1h-2ZM3 17h2v1h-2ZM15 17h2v1h-2ZM2 18h3v1h-3ZM7 18h2v1h-2ZM11 18h2v1h-2ZM15 18h3v1h-3Z"/>
+<path fill="#382f61" d="M6 3h8v1h-8ZM5 4h1v1h-1ZM14 4h1v1h-1ZM4 5h1v1h-1ZM15 5h1v1h-1ZM4 6h1v1h-1ZM15 6h1v1h-1ZM4 7h1v1h-1ZM15 7h1v1h-1ZM4 8h1v1h-1ZM15 8h1v1h-1ZM4 9h1v1h-1ZM15 9h1v1h-1ZM4 10h1v1h-1ZM15 10h1v1h-1ZM5 11h1v1h-1ZM14 11h1v1h-1ZM6 12h8v1h-8ZM5 15h2v1h-2ZM13 15h2v1h-2ZM8 16h4v1h-4Z"/>
+<path fill="#358ede" d="M6 4h8v1h-8ZM5 5h1v1h-1ZM10 5h5v1h-5ZM9 6h2v1h-2ZM13 6h2v1h-2ZM8 7h2v1h-2ZM6 8h3v1h-3ZM5 9h2v1h-2Z"/>
+<path fill="#fffaff" d="M6 5h1v1h-1ZM6 6h2v1h-2Z"/>
+<path fill="#77eaff" d="M7 5h3v1h-3ZM5 6h1v1h-1ZM8 6h1v1h-1ZM5 7h3v1h-3ZM5 8h1v1h-1ZM7 15h6v1h-6Z"/>
+<path fill="#394893" d="M11 6h2v1h-2ZM10 7h5v1h-5ZM9 8h6v1h-6ZM7 9h8v1h-8ZM5 10h10v1h-10ZM6 11h8v1h-8Z"/>
+<path fill="#f992ce" d="M9 18h2v1h-2Z"/>
+</g></g>
+<path stroke="#9c5ac1" stroke-width="2" d="M91 26v52"/>
+<g font-family="Arial, Liberation Sans, sans-serif" font-weight="bold">
+<text x="113" y="36" font-size="16" letter-spacing="2" fill="#e7afff" xml:space="preserve">MÓDULO 02</text>
+<text x="112" y="75" font-size="31" fill="#fcf1ff">Fundamentos</text></g><path fill="#e7afff" transform="translate(823 25) scale(1)" d="M-1 -4h2v3h3v2H1v3h-2V1h-3v-2h3Z"/><path fill="#f992ce" transform="translate(867 42) scale(2)" d="M-1 -4h2v3h3v2H1v3h-2V1h-3v-2h3Z"/><path fill="#9c5ac1" transform="translate(791 53) scale(1)" d="M-1 -4h2v3h3v2H1v3h-2V1h-3v-2h3Z"/></svg>

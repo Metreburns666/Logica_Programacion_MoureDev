@@ -1,12 +1,17 @@
-# Clase 03 — Sintaxis, variables, tipos de datos y Hola Mundo
+# <img src="./cabecera-curso.svg" width="100%" alt="Clase 03 — Sintaxis, variables, tipos de datos y Hola Mundo">
 
 **17/12/2026 · Fundamentos · Reto #00 · Python 3.14.4 · Completada**
 
 [Enunciado del reto #00](https://github.com/mouredev/roadmap-retos-programacion/blob/main/Roadmap/00%20-%20SINTAXIS%2C%20VARIABLES%2C%20TIPOS%20DE%20DATOS%20Y%20HOLA%20MUNDO/ejercicio.md) · [Roadmap](https://retosdeprogramacion.com/roadmap)
 
+<a name="qué-cambia-al-reasignar-una-variable"></a>
+<img src="./descripcion-1.svg" width="100%" alt="¿Qué cambia al reasignar una variable? · En Python un nombre se vincula a un objeto. La asignación evalúa la expresión de la derecha y vincula el resultado al nombre de la izquierda. El tipo pertenece al objeto. En el ejercicio, my_variable queda asociado a la segunda cadena.">
+
+<!-- Fuente de la tarjeta
 ## ¿Qué cambia al reasignar una variable?
 
 En Python un nombre se vincula a un objeto. La asignación evalúa la expresión de la derecha y vincula el resultado al nombre de la izquierda. El tipo pertenece al objeto. En el ejercicio, `my_variable` queda asociado a la segunda cadena.
+-->
 
 ```python
 my_bool = True

@@ -1,8 +1,13 @@
-# Módulo 01 — Bienvenida
+# <img src="./cabecera-curso.svg" width="100%" alt="Módulo 01 — Bienvenida">
 
+<a name="objetivo"></a>
+<img src="./descripcion-1.svg" width="100%" alt="Objetivo · Ubicar los recursos del campus y aprender a encontrar los retos de programación que acompañan cada tema.">
+
+<!-- Fuente de la tarjeta
 ## Objetivo
 
 Ubicar los recursos del campus y aprender a encontrar los retos de programación que acompañan cada tema.
+-->
 
 ## Progreso
 

@@ -1,12 +1,17 @@
-# Clase 04 — Operadores y estructuras de control
+# <img src="./cabecera-curso.svg" width="100%" alt="Clase 04 — Operadores y estructuras de control">
 
 **18/12/2026 · Fundamentos · Reto #01 · Python**
 
 [Enunciado oficial](https://github.com/mouredev/roadmap-retos-programacion/blob/main/Roadmap/01%20-%20OPERADORES%20Y%20ESTRUCTURAS%20DE%20CONTROL/ejercicio.md)
 
+<a name="de-una-expresión-a-una-decisión"></a>
+<img src="./descripcion-1.svg" width="100%" alt="De una expresión a una decisión · Un operador transforma o compara valores. Una estructura de control determina qué instrucciones se ejecutan, cuántas veces y qué ocurre ante un error.">
+
+<!-- Fuente de la tarjeta
 ## De una expresión a una decisión
 
 Un operador transforma o compara valores. Una estructura de control determina qué instrucciones se ejecutan, cuántas veces y qué ocurre ante un error.
+-->
 
 | Familia | Qué permite observar |
 | --- | --- |

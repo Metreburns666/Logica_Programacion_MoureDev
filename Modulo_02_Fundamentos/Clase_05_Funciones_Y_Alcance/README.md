@@ -1,4 +1,4 @@
-# Clase 05 — Funciones y alcance
+# <img src="./cabecera-curso.svg" width="100%" alt="Clase 05 — Funciones y alcance">
 
 **18/12/2026 · Fundamentos · Python** · [Enunciado oficial](https://github.com/mouredev/roadmap-retos-programacion/blob/main/Roadmap/02%20-%20FUNCIONES%20Y%20ALCANCE/ejercicio.md)
 
@@ -6,9 +6,14 @@ Clase completada con el modelo de Brais Moure (MoureDev). Lucas Metrebian adapt�
 
 [Archivo de referencia](Metreburns666.py)
 
+<a name="imprimir-y-devolver-un-valor"></a>
+<img src="./descripcion-1.svg" width="100%" alt="Imprimir y devolver un valor · Una función puede mostrar un mensaje y terminar sin un retorno explícito. En ese caso devuelve None. Con return, quien llama recibe un valor que puede guardar, comparar o transformar. En el ejemplo de la clase, saludo() escribe en consola y return_greet() entrega una cadena.">
+
+<!-- Fuente de la tarjeta
 ## Imprimir y devolver un valor
 
 Una función puede mostrar un mensaje y terminar sin un retorno explícito. En ese caso devuelve `None`. Con `return`, quien llama recibe un valor que puede guardar, comparar o transformar. En el ejemplo de la clase, `saludo()` escribe en consola y `return_greet()` entrega una cadena.
+-->
 
 ## Parámetros y argumentos
 

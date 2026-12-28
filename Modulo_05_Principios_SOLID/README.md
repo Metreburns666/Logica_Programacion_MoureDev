@@ -1,8 +1,13 @@
-# Módulo 05 — Principios SOLID
+# <img src="./cabecera-curso.svg" width="100%" alt="Módulo 05 — Principios SOLID">
 
+<a name="objetivo"></a>
+<img src="./descripcion-1.svg" width="100%" alt="Objetivo · Aprender a separar responsabilidades y dependencias para construir código flexible y mantenible.">
+
+<!-- Fuente de la tarjeta
 ## Objetivo
 
 Aprender a separar responsabilidades y dependencias para construir código flexible y mantenible.
+-->
 
 ## Progreso
 

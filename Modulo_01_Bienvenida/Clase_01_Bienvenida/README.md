@@ -1,10 +1,15 @@
-# Clase 01 — Bienvenida
+# <img src="./cabecera-curso.svg" width="100%" alt="Clase 01 — Bienvenida">
 
 **17/12/2026 · Completada** · [Abrir la clase](https://campus.mouredev.pro/courses/take/logica-programacion/lessons/62605582-bienvenida)
 
+<a name="dos-rutas-con-objetivos-distintos"></a>
+<img src="./descripcion-1.svg" width="100%" alt="Dos rutas con objetivos distintos · La ruta de estudio del campus ayuda a decidir qué formación seguir. La sección Roadmap de Retos de Programación reúne los ejercicios que acompañan este curso. Para practicar un tema concreto, conviene empezar por el enunciado del reto correspondiente.">
+
+<!-- Fuente de la tarjeta
 ## Dos rutas con objetivos distintos
 
 La ruta de estudio del campus ayuda a decidir qué formación seguir. La sección Roadmap de Retos de Programación reúne los ejercicios que acompañan este curso. Para practicar un tema concreto, conviene empezar por el enunciado del reto correspondiente.
+-->
 
 ## Dónde encontrar cada recurso
 

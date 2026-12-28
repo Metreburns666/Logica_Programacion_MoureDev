@@ -1,10 +1,19 @@
-# Clase 02 — Introducción: Fundamentos
+# <img src="./cabecera-curso.svg" width="100%" alt="Clase 02 — Introducción: Fundamentos">
 
+<img src="./descripcion-1.svg" width="100%" alt="Descripción · Completada el 17/12/2026 · Lectura introductoria sin video, ejercicio ni evaluación.">
+
+<!-- Fuente de la tarjeta
 Completada el 17/12/2026 · Lectura introductoria sin video, ejercicio ni evaluación.
+-->
 
+<a name="qué-tienen-en-común-los-lenguajes"></a>
+<img src="./descripcion-2.svg" width="100%" alt="¿Qué tienen en común los lenguajes? · Los 11 ejercicios del módulo trabajan fundamentos que se pueden aplicar en distintos lenguajes. La sintaxis define cómo escribir una instrucción. La lógica determina qué decisiones tomar con los datos disponibles y qué resultado producir.">
+
+<!-- Fuente de la tarjeta
 ## ¿Qué tienen en común los lenguajes?
 
 Los 11 ejercicios del módulo trabajan fundamentos que se pueden aplicar en distintos lenguajes. La sintaxis define cómo escribir una instrucción. La lógica determina qué decisiones tomar con los datos disponibles y qué resultado producir.
+-->
 
 ## Ejemplo conceptual de backend
 
