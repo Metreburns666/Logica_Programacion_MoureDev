@@ -106,7 +106,7 @@ while i <= 10:
 # Manejo de excepciones
 try:
     print(10 / 0)
-except:
+except:  # noqa: E722
     print("Se ha producido un error")
 finally:
     print("Ha finalizado el manejo de excepciones")
