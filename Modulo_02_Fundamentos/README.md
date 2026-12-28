@@ -11,7 +11,7 @@ Consolidar el razonamiento con tipos, estructuras de control, funciones, estruct
 
 ## Progreso
 
-6/13 clases completadas (46,15 %). 5/11 ejercicios documentados, 2 resueltos por cuenta propia. Test pendiente.
+7/13 clases completadas (53,85 %). 6/11 ejercicios documentados, 2 resueltos por cuenta propia. Test pendiente.
 
 ## Temario provisional
 
@@ -21,7 +21,7 @@ Consolidar el razonamiento con tipos, estructuras de control, funciones, estruct
 - [x] [05 — Funciones y alcance](Clase_05_Funciones_Y_Alcance/README.md)
 - [x] [06 — Estructuras de datos](Clase_06_Estructuras_De_Datos/README.md)
 - [x] [07 — Cadenas de caracteres](Clase_07_Cadenas_De_Caracteres/README.md)
-- [ ] 08 — Valor y referencia
+- [x] [08 — Valor y referencia](Clase_08_Valor_Y_Referencia/README.md)
 - [ ] 09 — Recursividad
 - [ ] 10 — Pilas y colas
 - [ ] 11 — Clases
@@ -42,5 +42,7 @@ El módulo incluye una introducción, 11 ejercicios y un test de conocimientos.
 [Modelo del reto #03](Clase_06_Estructuras_De_Datos/Metreburns666.py) · Brais Moure. Práctica independiente pendiente.
 
 [Modelo del reto #04](Clase_07_Cadenas_De_Caracteres/modelo_mouredev.py) · Brais Moure. Práctica propia sin verificar.
+
+[Modelo del reto #05](Clase_08_Valor_Y_Referencia/Metreburns666.py) · Brais Moure. Práctica independiente pendiente.
 
 [Volver al índice](../README.md)

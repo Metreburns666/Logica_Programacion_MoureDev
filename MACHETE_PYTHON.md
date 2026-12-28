@@ -88,3 +88,12 @@ print(activo, type(activo))  # False <class 'bool'>
 En el modelo, `aabb` es isograma por tener frecuencias iguales. Validá la entrada vacía antes de consultar la primera frecuencia.
 
 [Repasar la clase 07](Modulo_02_Fundamentos/Clase_07_Cadenas_De_Caracteres/README.md)
+
+## Clase 08 — Valor y referencia
+
+- Reasignar un parámetro cambia el vínculo local. Modificar una lista compartida afecta a quienes la usan.
+- `==` compara valores e `is` comprueba identidad. Dos listas distintas pueden tener el mismo contenido.
+- `b = a` comparte el objeto. Si `a` es una lista, `a.copy()` crea otra lista que comparte los elementos internos.
+- Para ordenar sin cambiar la lista original, usar `sorted(datos)`.
+
+[Repasar la clase 08](Modulo_02_Fundamentos/Clase_08_Valor_Y_Referencia/README.md)
