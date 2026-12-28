@@ -80,3 +80,11 @@ print(activo, type(activo))  # False <class 'bool'>
 - Guardar teléfonos como texto preserva ceros iniciales. `isdigit()` acepta ². Para limitarse a 0–9, combinar la comprobación de dígitos con `isascii()`.
 
 [Repasar la clase 06](Modulo_02_Fundamentos/Clase_06_Estructuras_De_Datos/README.md)
+
+## Clase 07 — Cadenas de caracteres
+
+`texto[i:j]` excluye j. `find()` devuelve -1 si no encuentra el texto. `split()` separa y `join()` une. `strip()` recorta los extremos. Guardá el resultado de cada transformación porque `str` es inmutable.
+
+En el modelo, `aabb` es isograma por tener frecuencias iguales. Validá la entrada vacía antes de consultar la primera frecuencia.
+
+[Repasar la clase 07](Modulo_02_Fundamentos/Clase_07_Cadenas_De_Caracteres/README.md)
