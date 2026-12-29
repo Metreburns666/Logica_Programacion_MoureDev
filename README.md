@@ -23,7 +23,7 @@ mantenibilidad y aplicaciones backend.
 - Profesor: Brais Moure.
 - Fecha de inicio: 17/12/2026.
 - Estado: En curso.
-- Clases completadas: 9/65 anunciadas (13,85 %). Quedan 56.
+- Clases completadas: 10/65 anunciadas (15,38 %). Quedan 55.
 - Módulos visibles completados: 1/6.
 - Evaluaciones: ninguna rendida.
 
@@ -35,7 +35,7 @@ el contenido restante dentro del campus antes de fijar la numeración.
 | Módulo | Clases | Progreso |
 | --- | --- | --- |
 | [01 — Bienvenida](Modulo_01_Bienvenida/README.md) | 1/1 | 100 % |
-| [02 — Fundamentos](Modulo_02_Fundamentos/README.md) | 8/13 | 61,54 % |
+| [02 — Fundamentos](Modulo_02_Fundamentos/README.md) | 9/13 | 69,23 % |
 | [03 — Básico](Modulo_03_Basico/README.md) | 0/11 | 0 % |
 | [04 — Intermedio](Modulo_04_Intermedio/README.md) | 0/8 | 0 % |
 | [05 — Principios SOLID](Modulo_05_Principios_SOLID/README.md) | 0/7 | 0 % |
@@ -43,7 +43,7 @@ el contenido restante dentro del campus antes de fijar la numeración.
 
 ## Práctica y contribuciones
 
-Fundamentos · 7/11 ejercicios documentados, 3 resueltos por cuenta propia. [Clase 03 — Reto #00](Modulo_02_Fundamentos/Clase_03_Sintaxis_Variables_Tipos_De_Datos_Y_Hola_Mundo/README.md) · [Solución original](Modulo_02_Fundamentos/Clase_03_Sintaxis_Variables_Tipos_De_Datos_Y_Hola_Mundo/Metreburns666.py) · [PR #9952](https://github.com/mouredev/roadmap-retos-programacion/pull/9952) fusionada el 17/12/2026.
+Fundamentos · 8/11 ejercicios documentados, 3 resueltos por cuenta propia. [Clase 03 — Reto #00](Modulo_02_Fundamentos/Clase_03_Sintaxis_Variables_Tipos_De_Datos_Y_Hola_Mundo/README.md) · [Solución original](Modulo_02_Fundamentos/Clase_03_Sintaxis_Variables_Tipos_De_Datos_Y_Hola_Mundo/Metreburns666.py) · [PR #9952](https://github.com/mouredev/roadmap-retos-programacion/pull/9952) fusionada el 17/12/2026.
 
 [Clase 04 — Reto #01](Modulo_02_Fundamentos/Clase_04_Operadores_Y_Estructuras_De_Control/README.md) · [Solución original](Modulo_02_Fundamentos/Clase_04_Operadores_Y_Estructuras_De_Control/Metreburns666.py) · Extra verificado con 14 resultados.
 
@@ -56,6 +56,8 @@ Fundamentos · 7/11 ejercicios documentados, 3 resueltos por cuenta propia. [Cla
 [Clase 08 — Reto #05](Modulo_02_Fundamentos/Clase_08_Valor_Y_Referencia/README.md) · Modelo de Brais Moure. Asignación, mutación e intercambio verificados. Práctica independiente pendiente.
 
 [Clase 09 — Reto #06](Modulo_02_Fundamentos/Clase_09_Recursividad/README.md) · Solución propia verificada. Cuenta regresiva, factorial y Fibonacci con índices desde cero.
+
+[Clase 10 — Reto #07](Modulo_02_Fundamentos/Clase_10_Pilas_Y_Colas/README.md) · Modelo de Brais Moure. Pilas y colas. El comando `adelante` queda pendiente.
 
 Las soluciones originales se conservan en este repositorio. Para compartir una revisión con la comunidad, se usa una rama independiente del [fork](https://github.com/Metreburns666/roadmap-retos-programacion) por reto.
 

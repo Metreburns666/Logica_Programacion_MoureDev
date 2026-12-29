@@ -107,3 +107,12 @@ En el modelo, `aabb` es isograma por tener frecuencias iguales. Validá la entra
 - La memoización reutiliza resultados. Una pila explícita permite recorrer árboles profundos.
 
 [Repasar la clase 09](Modulo_02_Fundamentos/Clase_09_Recursividad/README.md)
+
+## Clase 10 — Pilas y colas
+
+- Pila LIFO. Con A, B y C, `pop()` devuelve C. Para mirar el último elemento sin retirarlo, usá `pila[-1]`.
+- Cola FIFO. Con A, B y C, `pop(0)` devuelve A. En una lista cuesta O(n). Con `deque`, `popleft()` cuesta O(1).
+- Antes de consultar o retirar, comprobá que haya elementos con `if pila:` o `if cola:`.
+- Si al volver de B a A se descarta B, el navegador pierde la posibilidad de avanzar. En el modelo de Brais, `adelante` queda pendiente.
+
+[Repasar la clase 10](Modulo_02_Fundamentos/Clase_10_Pilas_Y_Colas/README.md)
