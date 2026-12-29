@@ -97,3 +97,13 @@ En el modelo, `aabb` es isograma por tener frecuencias iguales. Validá la entra
 - Para ordenar sin cambiar la lista original, usar `sorted(datos)`.
 
 [Repasar la clase 08](Modulo_02_Fundamentos/Clase_08_Valor_Y_Referencia/README.md)
+
+## Clase 09 — Recursividad
+
+- El caso base termina una rama. Cada llamada debe acercarse a él.
+- Imprimir antes de llamar muestra la bajada. Multiplicar por el valor devuelto espera la vuelta.
+- Con índices desde cero, F(0) = 0 y F(7) = 13. Si el primer término ocupa la posición 1, el 13 está en la posición 8.
+- Una rama sin retorno explícito devuelve `None`. La anotación `-> int` no lo impide.
+- La memoización reutiliza resultados. Una pila explícita permite recorrer árboles profundos.
+
+[Repasar la clase 09](Modulo_02_Fundamentos/Clase_09_Recursividad/README.md)
