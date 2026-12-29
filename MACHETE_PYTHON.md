@@ -116,3 +116,13 @@ En el modelo, `aabb` es isograma por tener frecuencias iguales. Validá la entra
 - Si al volver de B a A se descarta B, el navegador pierde la posibilidad de avanzar. En el modelo de Brais, `adelante` queda pendiente.
 
 [Repasar la clase 10](Modulo_02_Fundamentos/Clase_10_Pilas_Y_Colas/README.md)
+
+## Clase 11 — Clases
+
+- `self` identifica la instancia que recibe la llamada. `__init__` establece su estado inicial.
+- `obj.surname = "Moure"` crea un atributo en el objeto. En el modelo, `Programmer.surname` sigue valiendo `None`.
+- `self.stack = []` dentro del inicializador crea una lista por pila. Asignar una lista recibida como argumento conserva la referencia.
+- `count()` devuelve la cantidad. `print()` recorre sin eliminar. Si entran A, B y C, la pila retira C y la cola retira A.
+- Si se admite `None` como dato, el retorno por sí solo no indica si la estructura estaba vacía.
+
+[Repasar la clase 11](Modulo_02_Fundamentos/Clase_11_Clases/README.md)

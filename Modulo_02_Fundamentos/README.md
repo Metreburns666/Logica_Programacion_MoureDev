@@ -11,7 +11,7 @@ Consolidar el razonamiento con tipos, estructuras de control, funciones, estruct
 
 ## Progreso
 
-9/13 clases completadas (69,23 %). 8/11 ejercicios documentados, 3 resueltos por cuenta propia. Test pendiente.
+10/13 clases completadas (76,92 %). 9/11 ejercicios documentados, 3 resueltos por cuenta propia. Test pendiente.
 
 ## Temario provisional
 
@@ -24,7 +24,7 @@ Consolidar el razonamiento con tipos, estructuras de control, funciones, estruct
 - [x] [08 — Valor y referencia](Clase_08_Valor_Y_Referencia/README.md)
 - [x] [09 — Recursividad](Clase_09_Recursividad/README.md)
 - [x] [10 — Pilas y colas](Clase_10_Pilas_Y_Colas/README.md)
-- [ ] 11 — Clases
+- [x] [11 — Clases](Clase_11_Clases/README.md)
 - [ ] 12 — Herencia y polimorfismo
 - [ ] 13 — Excepciones
 - [ ] 14 — Test de conocimientos: Fundamentos
@@ -48,5 +48,7 @@ El módulo incluye una introducción, 11 ejercicios y un test de conocimientos.
 [Solución propia del reto #06](Clase_09_Recursividad/Metreburns666.py) · [Modelo de Brais Moure](Clase_09_Recursividad/modelo_mouredev.py) · Ambos verificados.
 
 [Modelo del reto #07](Clase_10_Pilas_Y_Colas/Metreburns666.py) · Brais Moure. Navegación parcial. Práctica independiente pendiente.
+
+[Modelo del reto #08](Clase_11_Clases/Metreburns666.py) · Brais Moure. Práctica independiente pendiente.
 
 [Volver al índice](../README.md)
